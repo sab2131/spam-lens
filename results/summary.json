@@ -1,0 +1,57 @@
+{
+  "seed": 4511,
+  "sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "raw_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "clean_counts": {
+    "ham": 4517,
+    "spam": 642
+  },
+  "conflict_groups": 0,
+  "removed": 415,
+  "train_counts": {
+    "ham": 3613,
+    "spam": 514
+  },
+  "test_counts": {
+    "ham": 904,
+    "spam": 128
+  },
+  "stress_changed": 824,
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "length_median": {
+    "ham": 53.0,
+    "spam": 148.0
+  },
+  "scratch_max_proba_difference": 2.8310687127941492e-14,
+  "scratch_prediction_matches": 1032,
+  "winner": "MNB normalized TF-IDF",
+  "winner_f1_ci": [
+    0.9603174603174603,
+    0.996078431372549
+  ],
+  "winner_oov_empty_test": 2,
+  "winner_error_lengths": {
+    "ham": 28.5,
+    "spam": 70.0
+  },
+  "error_categories": {
+    "ham": {
+      "short": 2,
+      "digit": 1,
+      "url": 0,
+      "currency": 0
+    },
+    "spam": {
+      "short": 1,
+      "digit": 0,
+      "url": 0,
+      "currency": 0
+    }
+  }
+}
