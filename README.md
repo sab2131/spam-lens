@@ -50,6 +50,7 @@ Notes:
 ├── test_experiment.py    # unit tests
 ├── predict.py            # command-line demo of the selected model
 ├── requirements.txt
+├── SMS_Classification.ipynb #Colab folder to recreate, currently in progress
 ├── data/                 # unchanged UCI dataset + original readme
 └── results/              # CSV, JSON, and PDF outputs
 ```
